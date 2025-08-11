@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./perfil.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="./imgs/Logo.png" alt="" width="120px">
+        </div>
+
+        <div class="buscar" >
+            <form action="resultados" method="get">
+            <input type="search" placeholder="Encuentra..." class="buscarLetra ">
+
+        </form>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#">home</a></li>
+               
+                <li><a href="Buzon.html">mensajes</a></li>
+                <!-- crear subir imagenes desde el arvhico del sistema -->
+                <li><a href="#" id="abrirArchivo">Subir 🔼</a></li>
+                <input type="file" id="inputArchivo" accept="image/*" style ="display: none;">
+            </ul>
+        </nav>
+
+    </header>
+
+    <main  >
+        <!-- imagen de perfil -->
+        <div class="perfil"> 
+         <img src="./imgs/OIP.webp" alt="" class="foto-perfil">
+       
+
+             <div class="info-perfil"><!-- info del perfil -->
+            <h2> @calamardin_Arana</h2>
+            <p><strong>Nombre:</strong> calamardin Arana Bit</p>
+            <p><strong>Ciudad:</strong>Bogota D.C </p>
+            <h3><strong>Desarrollador web</strong></h3>
+            <button class="editar-perfil"> Editar Perfil</button>  </div>
+
+        </div>
+
+
+        <section class="publicaciones"> <h1><strong>Publicaciones</strong> </h1>
+</section>
+
+        <section id="imagenes">
+           
+
+        </section>
+
+    </main>
+    <script src="perfil.js" ></script>
+</body>
+</html>

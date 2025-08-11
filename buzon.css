@@ -1,0 +1,114 @@
+body{
+    background-color: bisque;
+    margin: 10rem;
+}
+
+.perfil{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 200px;
+    height: auto;
+    border-radius: 100%;
+}
+.tarjeta, .tarjeta1{
+    padding: 10px 4px;
+}
+.tarjeta{
+    display: flex;
+   justify-content: center;
+   align-items: center ;
+    flex-direction: column;
+    border: none;
+   background-color:chocolate;
+  justify-content: center;
+  
+   
+  
+}
+
+.tarjeta1.datos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1px;
+   border: none;
+    margin: 10px;
+  
+  
+}
+
+.datos{
+   
+   list-style: none;
+   padding: 0;
+   margin: 20px 0;
+    display: flex; 
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+
+    
+}
+
+.datos li{
+    background-color:rgb(255, 255, 255);
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+   
+}
+
+.datos :hover {
+    color: blue;
+    transform: scale(1.05);
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.3s ease;
+    
+}
+.tarjeta1.datos ul{
+    background-color: rgb(255, 255, 255);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    list-style: none;
+    
+}
+.tarjeta_completa{
+    background-color:chocolate;
+  box-shadow: 
+    -5px 0px 8px rgba(0, 0, 0, 0.5),
+     5px 0px 8px rgba(0, 0, 0, 0.5),
+     0px 5px 8px rgba(0, 0, 0, 0.5);
+     padding: 0;
+     width: fit-content;
+     margin: 50px auto;
+     display: flex;
+    flex-direction: column;
+    align-items: center; 
+     overflow: hidden;
+}
+
+
+
+
+.tarjeta2{
+    display: flex;
+    justify-content: flex-end;
+      align-items: center;
+    height: 150px;
+    width: 100%;
+    background-color: rgb(2, 2, 2); 
+    max-height: 150px;
+    
+}
+.logo1{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    width: 180px;
+    height: auto;
+}

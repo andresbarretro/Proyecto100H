@@ -1,0 +1,107 @@
+
+*{
+    margin: 0;
+}
+
+@font-face {
+    font-family:"playful";
+    src: url(./fonts/Playful\ Boxes.otf);
+}
+
+/* para que el video ocupe toda la pantalla */
+#bg-video {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover; /* recorta y ajusta el video */
+  z-index: -1; /* queda detrás del contenido */
+   }
+body{
+
+
+    background-size: cover;
+    background-repeat: no-repeat;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+}
+
+header{
+/*background-color: rgb(197, 115, 115, .8);*/
+height: 100px;
+}
+
+.logo{
+    margin-top: 15rem;
+    position: relative;
+    display: grid;
+    justify-content: center;
+}
+.img-logo{
+    width: 250px;
+
+}
+.form{
+    /* min-width: 200px; */
+    /* width: 500px; */
+    border-radius: 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* margin-top: 3rem;
+    margin-left: 60rem;
+    margin-right: 60rem; */
+    margin: 20rem auto;
+    padding:2rem;
+    /* background-color: transparent; */
+    /* box-shadow: 6px 6px 6px #fcfcfc; */
+    font-family: "playful";
+    /* color: rgb(0, 0, 0); */
+
+     background-color: rgb(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    box-shadow: 6px 4px 30px #f7f5f5;
+}
+
+
+input{
+    width: 15rem ;
+    margin: 1rem auto;
+
+    height: 2.5rem;
+    background-color: #3a2323;
+}
+input::placeholder{
+    color: antiquewhite;
+    font-family:"playful";
+    text-align: center;
+    font-size: 2rem;
+}
+input[ type="password"]{
+    color: antiquewhite;
+    font-size: x-large;
+}
+
+input[type= "text"]{
+    color: antiquewhite;
+    font-size: x-large;
+}
+
+.boton-ingreso{
+    margin-top: 0.5rem;
+    margin: 1rem;
+    color: antiquewhite;
+    background-color: black;
+    border-radius: 15px;
+    box-shadow: 5px 5px 10px rgb(15, 15, 15);
+    height: 2rem;
+    width: 10rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     }

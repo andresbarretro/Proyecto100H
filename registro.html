@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro JA!</title>
+    <link rel="stylesheet" href="registro.css">
+</head>
+<body>
+     <header>
+        <div class="logo"> <img class="img-logo" src="./imgs/Logo.png"> </div>
+    </header>
+
+    <main>
+        <form onsubmit="Ingreso(); return false;" class="form">
+            <!-- nombres y apellidos -->
+            <input type="text" id="Usuario"  placeholder="Nombre y apellidos" required>
+            <!-- fecha de nacimiento -->
+            <!-- <label class="fecha" for="fechaNacimiento">Fecha de nacimiento</label> -->
+            <input type="date" id="fechaNacimiento" required>
+            <!--ingresar correo-->
+            <input type="email" id="correo" placeholder="correo" required>
+            <!-- Contraseña -->
+            <input type="password" id="Password"  placeholder="password" required>
+            <input type="password" id="ConfirmaPassword"  placeholder="Confirma el password" required>
+            <!-- boton de registro -->
+            <div class="button">
+                <button type="submit" class="boton-ingreso" onclick="Ingreso()">Registrar</button>
+                 <a href="./index.html" class="registro"> ¿Ya tienes una cuenta?</a>
+            </div>
+        </form>
+       
+        <script src="./main.js"></script>
+    </main>
+</body>
+</html>
